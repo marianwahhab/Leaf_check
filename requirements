@@ -1,0 +1,10 @@
+torch>=2.4
+gradio>=6.0
+numpy>=1.26
+pandas>=2.0
+opencv-python-headless>=4.9
+matplotlib>=3.8
+scikit-learn>=1.4
+jupyter>=1.0
+
+# Tested with Python 3.13, torch 2.16, gradio 6.34, numpy 2.5, pandas 3.0, OpenCV 5.0, scikit-learn 1.9
