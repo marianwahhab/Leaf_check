@@ -1,0 +1,41 @@
+{
+ "field": {
+  "n": 102,
+  "correct": 56,
+  "top3": 89,
+  "right_crop": 85,
+  "healthy_vs_sick": 94,
+  "answered": 65,
+  "answered_correct": 46
+ },
+ "top_mistakes": [
+  [
+   4,
+   "Tomato: Mosaic virus -> Tomato: Leaf mold"
+  ],
+  [
+   4,
+   "Tomato: Bacterial spot -> Tomato: Septoria leaf spot"
+  ],
+  [
+   4,
+   "Bell pepper: Bacterial spot -> Tomato: Septoria leaf spot"
+  ],
+  [
+   3,
+   "Potato: Early blight -> Potato: Late blight"
+  ],
+  [
+   2,
+   "Tomato: Leaf mold -> Tomato: Late blight"
+  ]
+ ],
+ "unknown_crops": {
+  "n": 21,
+  "said_not_sure": 10
+ },
+ "sift_real_pairs": {
+  "n": 60,
+  "accepted": 2
+ }
+}
